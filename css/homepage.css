@@ -1,0 +1,47 @@
+
+.hero {
+    background: linear-gradient(to right, #ff9a9e, #fecfef); /* Pink ke arah purple */
+    padding: 80px 10%;
+    position: relative;
+    height: 400px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: linear-gradient(to right, #ff9a9e, #fecfef); /* Tukar kod warna di sini */
+    color: #111;
+}
+body { font-family: Arial, sans-serif; margin: 0; color: #111; }
+a { text-decoration: none; color: inherit; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; border-bottom: 1px solid #eee; }
+.logo { font-size: 24px; font-weight: bold; letter-spacing: -1px; }
+.nav-left, .nav-right { display: flex; gap: 20px; font-size: 12px; font-weight: bold; }
+nav { display: flex; justify-content: center; gap: 30px; padding: 20px; font-size: 13px; font-weight: bold; text-transform: uppercase; }
+.hero { background-color: #f4f6f8; padding: 80px 10%; position: relative; height: 400px; }
+.hero-text-left { position: absolute; top: 100px; left: 10%; width: 250px; }
+.hero-text-left hr { width: 40px; border: 1px solid #000; margin-bottom: 15px; }
+.hero-text-right { position: absolute; top: 80px; right: 10%; text-align: right; }
+.hero-text-right h1 { font-size: 60px; line-height: 0.9; margin: 0; }
+.hero-text-right img {height: 0px 20px 10px 0px;
+margin: 50px 100px 10px 20px}
+/* Main Play Button */
+
+
+.gallery { padding: 40px 10%; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);}
+.gallery h2 {font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif"}
+.family-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px; background: linear-gradient(45deg, #EE9CA7 0%, #FFDDE1 100%);
+}
+.content { padding: 40px 10%; background: linear-gradient(#f4f6f8, #fff 15%); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 20px; }
+.card img { width: 100%; display: block; margin-bottom: 10px; }
+.card-details { display: flex; justify-content: space-between; align-items: center; }
+
+@media (max-width: 768px) {
+    .hero-text-right h1 { font-size: 40px; }
+    .grid { grid-template-columns: 1fr; }
+    .hero { height: auto; display: flex; flex-direction: column; gap: 30px; }
+    .hero-text-left, .hero-text-right,{ position: static; text-align: left; }
+}

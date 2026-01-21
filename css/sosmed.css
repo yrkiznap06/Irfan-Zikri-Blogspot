@@ -1,0 +1,39 @@
+@charset "utf-8";
+/* CSS Document */
+.interest-story { background: linear-gradient(45deg, #EE9CA7 0%, #FFDDE1 100%);}
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* Jarak antara butang */
+  padding: 40px;
+}
+.social-container { background: linear-gradient(45deg, #EE9CA7 0%, #FFDDE1 100%);}
+.big-logo-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;  /* Saiz butang yang besar */
+  height: 85px;
+  background-color: white;
+  border-radius: 20px; /* Bucu bulat tapi tak terlalu bulat (Y2K style) */
+  border: 3px solid #111;
+  box-shadow: 6px 6px 0px #81D4FA; /* Shadow biru tema kau */
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  overflow: hidden; /* Supaya gambar tak terkeluar bucu */
+}
+
+.big-logo-btn img {
+  width: 60%; /* Saiz logo dalam butang */
+  height: auto;
+  object-fit: contain;
+}
+
+.big-logo-btn:hover {
+  transform: scale(1.15) rotate(5deg); /* Membesar & senget sikit */
+  background-color: #FFF9C4; /* Tukar jadi kuning soft bila hover */
+  box-shadow: 0px 0px 0px #111;
+}
+
+.big-logo-btn:active {
+  transform: scale(0.95); /* Efek 'kena tekan' */
+}

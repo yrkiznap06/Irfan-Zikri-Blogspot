@@ -1,0 +1,121 @@
+.hero {
+    background: linear-gradient(to right, #a1c4fd, #c2e9fb); 
+    padding: 80px 10%;
+    position: relative;
+    height: 400px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: linear-gradient(to right, #ff9a9e, #fecfef); /* Tukar kod warna di sini */
+    color: #111;
+}
+body { font-family: Arial, sans-serif; margin: 0; color: #111; }
+a { text-decoration: none; color: inherit; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; border-bottom: 1px solid #eee; }
+.logo { font-size: 24px; font-weight: bold; letter-spacing: -1px; }
+.nav-left, .nav-right { display: flex; gap: 20px; font-size: 12px; font-weight: bold; }
+nav { display: flex; justify-content: center; gap: 30px; padding: 20px; font-size: 13px; font-weight: bold; text-transform: uppercase; }
+.hero { background-color: #f4f6f8; padding: 80px 10%; position: relative; height: 400px; }
+.hero-text-left { position: absolute; top: 100px; left: 10%; width: 250px; }
+.hero-text-left hr { width: 40px; border: 1px solid #000; margin-bottom: 15px; }
+.hero-text-right { position: absolute; top: 80px; right: 10%; text-align: right; }
+.hero-text-right h1 { font-size: 60px; line-height: 0.9; margin: 0; }
+.hero-text-right img {height: 0px 20px 10px 0px;
+margin: 10px 150px 15px 20px;   width: 250px;
+  background-color: cadetblue;
+  padding: 15px 15px 30px 15px; /* Ruang bawah lebih besar untuk teks */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;}
+
+.content { padding: 40px 10%; background: linear-gradient(to right, #a1c4fd, #c2e9fb) ;  }
+.content h2 {color: darkslateblue}
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 20px; }
+.card img { width: 100%; display: block; margin-bottom: 10px; }
+.card-details { display: flex; justify-content: space-between; align-items: center; }
+.card p {align-content: space-between; width: auto; font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif"; font-size: 18px; color: palevioletred; width: 10px 10px 15px 10px; margin: 20px 10px 20px 10px;}
+@media (max-width: 768px) {
+    .hero-text-right h1 { font-size: 40px; }
+    .grid { grid-template-columns: 1fr; }
+    .hero { height: auto; display: flex; flex-direction: column; gap: 30px; }
+    .hero-text-left, .hero-text-right,{ position: static; text-align: left; }
+}
+.letsgo p {color: hotpink; font-family:Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", "sans-serif"; }
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Gambar auto-susun ikut saiz screen */
+  gap: 15px;
+  padding: 20px;
+}
+.gallery { background: linear-gradient(to right, #a1c4fd, #c2e9fb);}
+.gallery-container img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; 
+  border-radius: 10px; 
+  border: 4px solid white; 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+  transition: transform 0.3s ease; linear-g
+}
+
+.gallery-container img:hover {
+  transform: scale(1.05); 
+}
+.gallery { padding: 40px 10%;background: linear-gradient(to right, #a1c4fd, #c2e9fb)}
+.gallery h2 {font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif"}
+.family-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px; background: linear-gradient(45deg, #EE9CA7 0%, #FFDDE1 100%);
+}
+
+.profile-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 60px; /* Jarak antara bahagian mak & bapak */
+    flex-wrap: wrap; /* Untuk mobile friendly */
+}
+
+/* Gambar Profile (Bulat & Clean) */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; /* Buat bulat terus */
+    object-fit: cover;
+    border: 4px solid white; /* Frame nipis je */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Bahagian Teks */
+.profile-text {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+.profile-text h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #111;
+    border-bottom: 2px solid #81D4FA; /* Garis bawah nipis warna biru tema kau */
+    display: inline-block;
+}
+
+.profile-text p {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Untuk screen phone */
+@media (max-width: 600px) {
+    .profile-item {
+        justify-content: center;
+        text-align: center;
+    }
+    .profile-text {
+        text-align: center;
+    }
+}
